@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Groeiboxen — De Groeiplek | Nele Meuleman</title>
     <meta name="description" content="Groeiboxen van De Groeiplek: kant-en-klare boxen met eenvoudige activiteiten die uitnodigen tot samenzijn. Bestel je groeibox.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:title" content="Groeiboxen — De Groeiplek | Nele Meuleman">
+    <meta property="og:description" content="Kant-en-klare boxen met eenvoudige activiteiten die uitnodigen tot samenzijn: Bubble-box en Sleutelhangerbox.">
+    <meta property="og:image" content="https://www.de-groeiplek.be/images/praktijk-web.jpg">
+    <meta property="og:url" content="https://www.de-groeiplek.be/groeiboxen.html">
+    <meta name="theme-color" content="#e96a32">
     <link rel="icon" type="image/svg+xml" href="DeGroeiplek.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +33,7 @@
         <li><a href="index.html#over-mij">Over mij</a></li>
         <li><a href="index.html#aanbod">Aanbod</a></li>
         <li><a href="index.html#werking">Werking</a></li>
-        <li><a href="groeiboxen.html">Groeiboxen</a></li>
+        <li><a href="groeiboxen.html" aria-current="page">Groeiboxen</a></li>
         <li><a href="index.html#contact">Contact</a></li>
     </ul>
 </nav>
@@ -83,9 +90,31 @@ window.GROEIBOXEN = [
             'Een eenvoudige uitleg — geen voorbereiding nodig'
         ],
         volledigeBeschrijving: 'De Bubble-box nodigt jullie uit om samen naar buiten te gaan en grote zeepbellen te maken. Geen voorbereiding nodig: alleen tijd, aandacht en samen plezier maken. Een kleine bubbel van samenzijn.'
+    },
+    {
+        id: 'sleutelhanger',
+        naam: 'Sleutelhangerbox',
+        kleur: 'linear-gradient(135deg,#ffdd10,#ff98c9)',
+        korteBeschrijving: 'Samen de mooiste, persoonlijke sleutelhangers maken met parels, letters en krimpfolie.',
+        leeftijd: 'Samen',
+        prijs: '€10',
+        extra: 'Een extra sleutelhanger kan voor €4 per stuk.',
+        opmerkingHint: 'Geef hier jullie lievelingskleuren en de gewenste letters door',
+        watZitErin: [
+            'Kleurrijke parels om te rijgen',
+            'Letters om je sleutelhanger te personaliseren',
+            'Krimpfolie om je eigen figuurtje te ontwerpen',
+            'Samengesteld met jullie lievelingskleuren en gewenste letters'
+        ],
+        volledigeBeschrijving: 'Met deze creatieve groeibox maken jullie samen de mooiste, persoonlijke sleutelhangers! Rijg kleurrijke parels, speel met letters en ontwerp je eigen figuurtje op krimpfolie. Voor jezelf of om cadeau te doen aan iemand die je graag ziet.'
     }
 ];
 </script>
+<div class="contact-bar" aria-label="Snel contact">
+    <a href="tel:+32477474367">Bel</a>
+    <a href="mailto:nele@de-groeiplek.be">Mail</a>
+</div>
+
 <script src="script.js"></script>
 <script src="shop.js"></script>
 </body>

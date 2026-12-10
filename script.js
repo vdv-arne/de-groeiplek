@@ -56,9 +56,28 @@ function submitWeb3Form(form) {
 function showFormError(form, btn, status) {
     if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-label') || 'Verstuur'; }
     if (status) {
-        status.textContent = 'Er ging iets mis. Probeer opnieuw of mail naar nele.meuleman@degroeiplek.be.';
+        status.textContent = 'Er ging iets mis. Probeer opnieuw of mail naar nele@de-groeiplek.be.';
         status.className = 'form-status error';
     }
 }
 
 document.addEventListener('DOMContentLoaded', initWeb3Forms);
+
+// ── Highlight the nav link of the section in view (homepage) ──
+document.addEventListener('DOMContentLoaded', function () {
+    if (!('IntersectionObserver' in window)) return;
+    var map = {};
+    document.querySelectorAll('.nav-links a[href^="index.html#"]').forEach(function (a) {
+        map[a.getAttribute('href').split('#')[1]] = a;
+    });
+    var sections = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    if (!sections.length) return;
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            Object.keys(map).forEach(function (id) { map[id].removeAttribute('aria-current'); });
+            map[en.target.id].setAttribute('aria-current', 'true');
+        });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function (sec) { io.observe(sec); });
+});

@@ -9,3 +9,7 @@ _x/
 *.docx
 /docs/
 .claude/
+
+# Full-size photo originals (web copies *-web.jpg are used)
+images/praktijk.jpg
+images/praktijk2.jpg
